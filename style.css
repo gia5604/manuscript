@@ -27,12 +27,12 @@ html {
 		line-height: 1.6;
 		padding-inline: var(--size-sm);
 		text-align: left;
-		margin: var(--size-md)
+		margin: var(--size-sm)
 	}
 
 	h1{
 		color: var(--green);
-		font-size: clamp(5rem, 9.5rem, 10rem);
+		font-size: clamp(1rem, 10vw, 10rem);
 		line-height: 1.2;
 		text-align: center;
 	}
@@ -47,7 +47,7 @@ html {
 	h2{
 		color: var(--white);
 		background-color: var(--black);
-		font-size: var(--size-md);
+		font-size: clamp(1rem, 3vw, 2rem);
 		line-height: 1.2;
 		padding: var(--size-sm);
 		position: sticky;
@@ -62,7 +62,7 @@ html {
 main {
 	display: grid;
 	grid-template-columns: 1fr 3fr;
-	gap: var(--size-md)
+	gap: clamp(0.5rem, 2vw, 2rem);
 }
 
 .blink {
@@ -79,24 +79,28 @@ main {
 
 .monitor {
 	background-color: var(--black);
-	border: 1rem solid var(--white);
-	padding: var(--size-sm);
-	margin: var(--size-md);
+	border: clamp(0.2rem, 1vw, 1rem) solid var(--white);
+	padding: clamp(0.25rem, 1vw, 1rem);
+	margin: clamp(0.25rem, 2vw, 2rem);
 }
 
 .contents {
-	position: sticky;
-	inset-block-start: var(--size-lg);
-	align-self: start;
 	display: flex;
 	flex-direction: column;
 	gap: var(--size-sm);
+
+	@media(width > 950px) {
+		position: sticky;
+		inset-block-start: var(--size-lg);
+		align-self: start;
+	}
 }
 
 .contents a {
 	color: var(--white);
 	border: 0.1rem solid var(--white);
 	padding: var(--size-sm);
+	font-size: clamp(0.75rem, 1.5vw, 1rem)
 }
 
 .text {
@@ -114,7 +118,7 @@ main {
 }
 
 @keyframes blink {
-	0%. 100% { opacity: 1; }
+	0%, 100% { opacity: 1; }
 	50% {opacity: 0;}
 }
 
