@@ -80,7 +80,7 @@ h3 {
 }
 
 h3 a {
-	color: var(--green);
+	color: var(--white);
 }
 
 main {
@@ -179,7 +179,7 @@ blockquote {
 }
 
 .response {
-	color: var(--darkgrey);
+	color: var(--green);
 	font-size: clamp(1rem, 1.5vw, 1.25rem);
 	line-height: 1.5;
 	padding-inline: var(--size-sm);
