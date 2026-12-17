@@ -6,6 +6,7 @@
 	--font-body:'Helvetica', helvetica;
 	--font-heading:'Helvetica', helvetica;
 
+	--size-xxlg: 5rem;
 	--size-xlg: 4rem;
 	--size-lg: 3rem;
 	--size-md: 2rem;
@@ -58,15 +59,17 @@ main {
 
 .contents {
 	position: sticky;
-	inset-block-start: var(--size-xlg);
+	inset-block-start: var(--size-lg);
 	align-self: start;
 	display: flex;
 	flex-direction: column;
-	gap: var(--size-sm)
+	gap: var(--size-sm);
 }
 
-.contents a{
+.contents a {
 	color: var(--white);
+	border: 1px solid var(--white);
+	padding: var(--size-sm);
 }
 
 .text {
@@ -75,5 +78,12 @@ main {
 	text-align: center;
 }
 
+.top {
+	margin-block-start: var(--size-xxlg);
+	text-align: center;
+	line-height: var(--size-sm);
+	inline-size: fit-content;
+	padding: var(--size-sm);
+}
 
 
