@@ -1,7 +1,7 @@
 :root {
 	--white:#FFFFFF;
 	--black:#000000;
-	--grey:#606060;
+	--grey:#5a5a5a;
 
 	--font-body:'Helvetica', helvetica;
 	--font-heading:'Helvetica', helvetica;
@@ -10,6 +10,38 @@
 	--size-lg: 3rem;
 	--size-md: 2rem;
 	--size-sm: 1rem;
-	
+
+	body {
+		background-color: var(--black);
+		color: var(--white);
+		font-family: var(--font-body);
+		font-size: var(--size-sm);
+		line-height: 1.6;
+		padding-inline: var(--size-sm);
+		text-align: left;
+	}
+
+	h1{
+		color: var(--grey);
+		line-height:1.2;
+	}
+
+	header p{
+		color: var(--grey);
+		font-size: var(--size-sm);
+	}
+
+
+	h2{
+		color: var(--white);
+		font-size: var(--size-md);
+		line-height: 1.5;
+	}
+
+.text {
+	color: var(--grey);
+	font-size: var(--size-sm);
+	text-align: center;
+}
 
 }
