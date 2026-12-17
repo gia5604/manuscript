@@ -23,16 +23,18 @@
 		text-align: left;
 	}
 
-
-
 	h1{
 		color: var(--grey);
-		line-height:1.2;
+		font-size: clamp(5rem, 9.5rem, 10rem);
+		line-height: 1.2;
+		text-align: center;
 	}
 
 	header p{
 		color: var(--grey);
 		font-size: var(--size-sm);
+		border-block-end: 1px solid var(--white);
+		padding-block: var(--size-sm);
 	}
 
 
