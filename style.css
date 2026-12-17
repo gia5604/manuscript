@@ -1,7 +1,13 @@
+html {
+	background-color: var(--black);
+}
+
 :root {
 	--white:#FFFFFF;
 	--black:#000000;
 	--grey:#5a5a5a;
+	--darkgrey:#686868;
+	--green:#00720b;
 
 	--font-body:'Helvetica', helvetica;
 	--font-heading:'Helvetica', helvetica;
@@ -14,17 +20,18 @@
 	}
 
 	body {
-		background-color: var(--black);
+		background-color: var(--grey);
 		color: var(--white);
 		font-family: var(--font-body);
 		font-size: var(--size-sm);
 		line-height: 1.6;
 		padding-inline: var(--size-sm);
 		text-align: left;
+		margin: var(--size-md)
 	}
 
 	h1{
-		color: var(--grey);
+		color: var(--green);
 		font-size: clamp(5rem, 9.5rem, 10rem);
 		line-height: 1.2;
 		text-align: center;
@@ -36,7 +43,6 @@
 		border-block-end: 1px solid var(--white);
 		padding-block: var(--size-sm);
 	}
-
 
 	h2{
 		color: var(--white);
@@ -59,6 +65,25 @@ main {
 	gap: var(--size-md)
 }
 
+.blink {
+	animation: blink 1s infinite;
+}
+
+.author {
+	display: flex;
+	justify-content: end;
+	gap: var(--size-sm);
+	border-block-end: 0.1rem solid var(--white);
+	padding-block: var(--size-sm);
+}
+
+.monitor {
+	background-color: var(--black);
+	border: 1rem solid var(--white);
+	padding: var(--size-sm);
+	margin: var(--size-md);
+}
+
 .contents {
 	position: sticky;
 	inset-block-start: var(--size-lg);
@@ -70,7 +95,7 @@ main {
 
 .contents a {
 	color: var(--white);
-	border: 1px solid var(--white);
+	border: 0.1rem solid var(--white);
 	padding: var(--size-sm);
 }
 
@@ -88,4 +113,8 @@ main {
 	padding: var(--size-sm);
 }
 
+@keyframes blink {
+	0%. 100% { opacity: 1; }
+	50% {opacity: 0;}
+}
 
