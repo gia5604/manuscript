@@ -61,6 +61,7 @@ header p {
 	margin: 0;
 }
 
+/* sticky headers used so reader knows what paragraph they are on */
 h2 {
 	color: var(--white);
 	background-color: var(--black);
@@ -73,6 +74,7 @@ h2 {
 	text-align: center;
 }
 
+/* green sticky for my response */
 .response h2{
 	background-color: var(--green);
 	color: var(--black);
@@ -98,11 +100,13 @@ main {
 	}
 }
 
+/* accessibility */
 @media (prefers-reduced-motion: no-preference) {
 	.blink {
 		animation: blink 1s infinite;
 	}
 }
+
 
 .author {
 	background-color: var(--grey);
@@ -115,6 +119,7 @@ main {
 	padding-inline: var(--size-md);
 }
 
+/* quote from reading */
 blockquote {
 	background-color: var(--white);
 	color: var(--black);
@@ -130,6 +135,7 @@ blockquote {
 	}
 }
 
+/* computer monitor design */
 .monitor {
 	background-color: var(--black);
 	border: clamp(0.2rem, 1vw, 1rem) solid var(--white);
@@ -137,6 +143,7 @@ blockquote {
 	margin: clamp(0.25rem, 2vw, 2rem);
 }
 
+/* sticky content menu */
 .contents {
 	display: flex;
 	gap: 0;
@@ -201,15 +208,18 @@ blockquote {
 	}
 }
 
+/* underline under links */
 a {
 	text-decoration: underline;
 }
 
+/* highligts the links */
 a:focus-visible {
 	background-color: var(--green);
 	color: var(--black);
 }
 
+/* makes the underscore blink at the end of the title */
 @keyframes blink {
 
 	0%,
@@ -249,6 +259,7 @@ a:focus-visible {
 		padding: var(--size-sm);
 	}
 
+/*keyboard design used grid instead of flexbox so i can position each number in a specific row and column */
 	.contents {
 		display: grid;
 		grid-template-columns: repeat(7, 1fr);
@@ -291,6 +302,8 @@ a:focus-visible {
 		grid-row: 2;
 	}
 }
+
+/* making squares for the design on mobile */
 
 .blank {
 	display: none;
