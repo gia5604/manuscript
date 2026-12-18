@@ -7,7 +7,7 @@ html {
 :root {
 	--white: #FFFFFF;
 	--black: #000000;
-	--grey: #A0A0A0;
+	--grey: #c6c6c6;
 	--darkgrey: #909090;
 	--green: #009d41;
 
@@ -71,6 +71,11 @@ h2 {
 	position: sticky;
 	inset-block-start: 0;
 	text-align: center;
+}
+
+.response h2{
+	background-color: var(--green);
+	color: var(--black);
 }
 
 h3 {

@@ -37,4 +37,4 @@ Reduced-motion preferences
 
 ## AI Use
 
-https://chatgpt.com/c/6b237015-5128-83ea-820c-e6edcfcb10e3
+https://chatgpt.com/share/6b24934a-8fb4-83e9-b53b-3b7a875f2c7b
